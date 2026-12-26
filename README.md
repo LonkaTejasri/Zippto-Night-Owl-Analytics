@@ -23,3 +23,13 @@ Analyzed 340K+ food delivery records across 16 weeks.
 Performed data cleaning, business analysis, city comparisons,
 night vs day performance analysis, and experiment evaluation.
 Created an interactive Streamlit dashboard.
+## Technologies Used
+- Python
+- Pandas
+- Plotly
+- Streamlit
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- ## Live Dashboard
+[View Interactive Dashboard](https://zippto-night-owl-analytics-ged2ii6rqrsupfecucdqwp.streamlit.app/)
