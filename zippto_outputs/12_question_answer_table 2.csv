@@ -1,0 +1,13 @@
+question,query_or_calculation,answer,unit
+1,Count cleaned DELIVERED rows across all 16 weeks,316981,orders
+2,Sum delivered GMV plus linked negative REFUNDED GMV by city since 28-Sep-2026 IST,See net_gmv_by_city.csv,INR; ranked
+3,Night delivered orders / all delivered orders since launch * 100,16.89,%
+4,"Mean delivered-order GMV since launch, grouped Night/Day",See aov_night_day.csv,INR/order
+5,Delivered minutes <= promised minutes; mean * 100 by Night/Day,See on_time_night_day.csv,%
+6,22%*(GMV-discount)+delivery fee-rider-packaging-refund impact; subtract all night-enabled store-night fixed costs from Night,Night -24.36; Day 94.88,INR/order
+7,City with lowest night total contribution after all city night-store fixed costs / city night orders,Hyderabad,city
+8,Customers with 2+ night orders / customers with 1+ night order since launch * 100,85.72,%
+9,Absolute linked refunded GMV / delivered GMV by original order Night/Day * 100,Night 2.72; Day 1.81,%
+10,Exact duplicate rows plus duplicate source representations removed,3702,rows
+11,Raw created_at strings ending in Z,102224,rows
+12,Night orders / assigned customers; lift=(free_delivery-control)/control*100,See experiment_summary.csv,orders/user; % lift

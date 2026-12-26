@@ -1,0 +1,11 @@
+data_quality_metric,value
+Raw order rows,340249
+Raw rows stamped UTC (Z),102224
+Exact duplicate rows removed,1133
+Duplicate representations removed after normalization,2569
+Total duplicate rows removed,3702
+Test rows removed after deduplication,900
+Cleaned delivered orders (all weeks),316981
+Refund records retained separately,10005
+Cancelled records retained separately,8661
+Cleaned order rows remaining,335647

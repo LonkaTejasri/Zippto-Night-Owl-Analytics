@@ -1,0 +1,26 @@
+ZIPTTO NIGHT OWL - CFO READOUT (DRAFT)
+Analysis window: 28 September 2026 through 2026-11-22 (IST)
+
+DEMAND
+- Clean delivered orders across all 16 weeks: 316,981.
+- Delivered orders since launch: 173,726; night orders: 29,343 (16.89%).
+- Night AOV: Rs 475.08; day AOV: Rs 575.30.
+- Highest net-GMV city: Bengaluru (Rs 32,123,772).
+
+UNIT ECONOMICS
+- Night contribution margin/order: Rs -24.36; day: Rs 94.88.
+- Most negative night contribution margin/order: Hyderabad (Rs -54.67).
+- Night repeat rate: 85.72%.
+
+EXPERIMENT
+- Free delivery: 0.747 night orders per assigned user vs control 0.650; lift 14.85%. 95% CI for absolute difference: [0.067, 0.126]. Welch p-value: nan.
+
+DATA QUALITY
+- Removed duplicate order rows: 3,702; excluded test rows after deduplication: 900.
+- Raw UTC-stamped rows: 102,224.
+
+DECISION NOTES
+- Night demand is 16.89% of delivered orders since launch. Evaluate expansion against fully loaded night-store costs, not demand alone.
+- Review city-level night unit economics before expanding capacity; the lowest-margin city is Hyderabad.
+- Treat the experiment result as directional unless confidence intervals and p-values support a reliable effect. Check weekly trend for novelty/fade.
+- This is a data-generated draft; validate assumptions and operational context before making staffing or expansion decisions.
