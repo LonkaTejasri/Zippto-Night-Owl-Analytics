@@ -116,3 +116,24 @@ st.caption(
     "Contribution margin includes the provided gross-margin, delivery-fee, packaging, rider, "
     "and night-store cost inputs. Figures are estimates and depend on cleaning and allocation rules."
 )
+st.subheader("Business analysis")
+# WEEK FILTER
+st.subheader("Weekly Performance")
+
+weekly_df = read_dataset("night_weekly_trend.csv")
+
+if weekly_df is not None and not weekly_df.empty:
+    week_column = weekly_df.columns[0]
+
+    weeks = ["All Weeks"] + weekly_df[week_column].dropna().astype(str).unique().tolist()
+
+    selected_week = st.selectbox("Select Week", weeks)
+
+    if selected_week == "All Weeks":
+        filtered_weekly_df = weekly_df
+    else:
+        filtered_weekly_df = weekly_df[
+            weekly_df[week_column].astype(str) == selected_week
+        ]
+
+    st.dataframe(filtered_weekly_df, use_container_width=True)
